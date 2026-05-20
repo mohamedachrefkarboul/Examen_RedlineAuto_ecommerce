@@ -227,6 +227,4 @@ Examen_RedlineAuto_ecommerce/
 | Database | MySQL 8 + JPA/Hibernate |
 | Build | Gradle 8.14 + AGP 8.x |
 
----
 
-<p align="center">Made with ❤️ · Redline Auto © 2025</p>
