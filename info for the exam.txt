@@ -1,0 +1,7 @@
+🧪 Demo Data	Tap "Fill Demo Data" button in payment screen — Card: 4111 1111 1111 1111, Holder: John Doe, Expiry: 12/26, CVV: 123. PayPal: demo@paypal.com
+🛒 Cart Badge	Cart is now its own tab in the bottom nav with a live red badge showing item count — updates instantly when you add a car
+🔔 Payment Notification	After paying, a local push notification fires: "✅ Payment Confirmed! Tesla Model S — 89990 TND paid via Credit Card"
+🚗 Order Status Tracking	Orders auto-progress: Processing → Confirmed (5s) → Preparing (12s) → On the Way (20s) — each step fires its own notification
+Nom d'utilisateur : admin
+Mot de passe : admin123
+Rôle : ADMIN
